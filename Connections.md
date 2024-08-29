@@ -13,3 +13,8 @@ rules:
     acceptors: [silero_say_acceptor]
 ...
 ```
+
+Keys:
+* `ver` - version of connection file
+* `includes` - yaml files to load too
+* `rules` - list of connection rules
