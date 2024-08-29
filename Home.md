@@ -1,10 +1,3 @@
-Welcome to the Liza wiki!
+Добро пожаловать в вики!
 
-Liza - asistant project on python.
-
-***
-
-Links:
-
-[Connections](Connections)
-***
+Liza - проект ассистента написаный на языке python.
